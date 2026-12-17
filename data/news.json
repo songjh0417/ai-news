@@ -1,161 +1,120 @@
 {
- "window_start": "2026-12-15T17:55+09:00",
- "window_end": "2026-12-16T17:55+09:00",
+ "window_start": "2026-12-16T09:00+09:00",
+ "window_end": "2026-12-17T09:00+09:00",
  "stories": [
   {
    "section": "국내",
-   "title": "네이버, 개인형 AI 에이전트 ‘버드’ 출시",
-   "summary": "쇼핑·예약·지도·캘린더·메일을 한 대화창에서 처리하는 앱이다. 만 19세 이상 회원이 본인 인증을 거쳐 쓸 수 있고, 친구 초대 방식으로 이용자를 차례로 늘린다. 결제와 예약 확정은 이용자가 마지막에 승인해야 한다.",
-   "published": "2026-12-16T09:13+09:00",
+   "title": "카카오, 기업용 AI 상담·결제 연결 플랫폼 출시",
+   "summary": "기업이 카카오톡 채널과 쇼핑몰을 한 번 연결해 두면 카카오의 AI 에이전트를 이어서 쓸 수 있는 ‘카나나 비즈니스 커넥트’다. 첫 에이전트는 고객 문의에 답하는 ‘카나나 상담매니저’이며, 20여 개 브랜드 채널이 연동을 준비하고 있다. 결제는 이용자가 주문 내용과 금액을 직접 확인해야 진행된다.",
+   "published": "2026-12-16T13:59+09:00",
    "sources": [
     {
-     "name": "뉴스1",
-     "url": "https://www.news1.kr/it-science/internet-platform/6388261"
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261216000708"
     },
     {
-     "name": "인공지능신문",
-     "url": "https://www.aitimes.kr/news/articleView.html?idxno=43247"
+     "name": "서울경제",
+     "url": "https://www.sedaily.com/article/20127524"
     }
    ]
   },
   {
    "section": "국내",
-   "title": "정부, 내년 국산 AI 반도체에 4,256억 원 투자",
-   "summary": "데이터센터와 피지컬 AI용 칩을 두 축으로 연구개발과 실증 사업을 추진한다. 국산 칩의 성능을 같은 조건에서 시험하는 공인 인증 ‘K-Perf TTA Verified’도 시작했다. 측정에 쓰는 AI 모델은 4종에서 12종으로 늘었다.",
-   "published": "2026-12-16T10:00+09:00",
+   "title": "교육부, 대학 AI 기초교육 지원 40곳으로 확대",
+   "summary": "내년에 20개 대학을 새로 뽑아 지원 대상을 두 배로 늘린다. 총예산은 132억 1,000만 원이고, 대학마다 한 해 약 3억 원씩 2년간 받는다. 인문·예체능 등 비공학 계열 학생이 자기 전공에 AI를 활용하도록 돕는 데 무게를 둔다.",
+   "published": "2026-12-17T07:00+09:00",
    "sources": [
     {
-     "name": "SBS",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895304"
-    },
+     "name": "뉴스후플러스",
+     "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77279"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "삼정KPMG, 정보보호 공시 돕는 AI 플랫폼 내년 1월 출시",
+   "summary": "AI가 항목 분류를 추천하고 공시 양식을 자동으로 만들어 주는 서비스다. 내년부터 정보보호 공시 의무가 유가증권·코스닥 상장사 전체로 넓어지는 데 맞춰 개발했다. 공시하지 않으면 과태료를 물 수 있다.",
+   "published": "2026-12-17T08:41+09:00",
+   "sources": [
     {
      "name": "아시아경제",
-     "url": "https://view.asiae.co.kr/article/2026121608233111165"
-    }
-   ]
-  },
-  {
-   "section": "국내",
-   "title": "교육부 “AI 판별 결과만으로 부정행위 단정 못 한다”",
-   "summary": "교육 분야 AI 윤리원칙을 4년 만에 고친 시안을 공개했다. 과제나 연구에 AI를 썼다면 사용 사실과 범위를 밝히고, 부정행위 여부는 당사자 설명과 다른 증거까지 살펴 판단하도록 했다. 법적 구속력은 없으며 내년 새 학기 전에 확정할 예정이다.",
-   "published": "2026-12-16T12:00+09:00",
-   "sources": [
-    {
-     "name": "뉴스1",
-     "url": "https://www.news1.kr/society/education/6388436"
-    },
-    {
-     "name": "경향신문",
-     "url": "https://www.khan.co.kr/article/202612161455001/"
-    },
-    {
-     "name": "서울신문",
-     "url": "https://seoul.co.kr/news/society/2026/12/16/20261216500156"
-    }
-   ]
-  },
-  {
-   "section": "국내",
-   "title": "삼성전자 “2030년 AI용 메모리 수요, 세계 생산량 넘을 수도”",
-   "summary": "AI가 대화 맥락을 기억해 두는 데 쓰는 ‘KV캐시’ 용량 수요가 해마다 2.5배씩 늘 것으로 내다봤다. 2030년에는 이 수요가 전 세계 D램과 낸드플래시 생산량을 웃돌 수 있다는 전망이다. 서울에서 열린 AI 반도체 콘퍼런스에서 나온 회사 측 추정이다.",
-   "published": "2026-12-16T15:23+09:00",
-   "sources": [
-    {
-     "name": "아이뉴스24",
-     "url": "https://m.inews24.com/v/2038093"
+     "url": "https://view.asiae.co.kr/article/2026121708413937720"
     }
    ]
   },
   {
    "section": "해외",
-   "title": "엔비디아, 중국행 AI 칩 4종 출하 중단",
-   "summary": "로이터와 사우스차이나모닝포스트가 소식통을 인용해 보도했다. 미국 수출 규정상 판매할 수 있는 L20, RTX Pro 5000, RTX Pro 6000D 등이 대상이다. 중단 이유와 기간은 알려지지 않았고, 엔비디아는 바로 답하지 않았다.",
-   "published": "2026-12-15T19:00+09:00",
+   "title": "미국 4개 주, 오픈AI·앤트로픽·구글 등 AI 기업 9곳에 소송",
+   "summary": "로드아일랜드·뉴멕시코·켄터키·뉴햄프셔주 법무장관이 최첨단 AI 개발은 ‘극도로 위험한 활동’이라고 주장하며 소송을 냈다. 독립 감시인이 안전하다고 판단할 때까지 고위험 신규 모델의 학습과 출시를 막아 달라는 요구다. 메타, 스페이스X와 딥시크 등 중국 기업도 피고에 포함됐다.",
+   "published": "2026-12-17T06:31+09:00",
    "sources": [
     {
-     "name": "SCMP",
-     "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
-    },
-    {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-china-shipments-185149730.html"
+     "name": "NBC Montana",
+     "url": "https://nbcmontana.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
     }
    ]
   },
   {
    "section": "해외",
-   "title": "트럼프, 국제 AI 규제 거부… 중국과 안전장치 논의는 열어둬",
-   "summary": "미국 도럴에서 열린 G20 정상회의에서 국제기구 차원의 AI 규제를 거부한다고 밝혔다. 다만 시진핑 중국 국가주석과 안전장치를 논의하겠다고 했다. 시 주석은 공동 연구센터를 제안했고, 이탈리아·핀란드 정상은 국제 협력이 필요하다고 했다.",
-   "published": "2026-12-16T08:20+09:00",
+   "title": "미 하원 민주당, ‘AI 권리장전’ 10개 원칙 공개",
+   "summary": "최첨단 AI 모델은 출시 전에 의무 심사를 받고, AI 에이전트는 사람이 아님을 밝혀야 한다는 내용이다. 공공 안전에 피해를 주면 개발사가 책임지게 하자는 원칙도 담았다. 특정 법안을 지지한 것은 아니며, 법안이 통과돼도 대통령이 거부권을 쓸 수 있다.",
+   "published": "2026-12-17T08:13+09:00",
    "sources": [
     {
-     "name": "Korea Times(로이터)",
-     "url": "https://www.koreatimes.co.kr/world/20261216/trump-xi-and-europeans-differ-over-global-ai-rules"
-    },
-    {
-     "name": "Korea JoongAng Daily",
-     "url": "https://www.koreajoongangdaily.com/world/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/13025546"
+     "name": "이데일리",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01797446645679504"
     }
    ]
   },
   {
    "section": "해외",
-   "title": "오라클, 미국 칩 규제 강화로 고객 선급금 133억 달러 환불",
-   "summary": "공시에서 고객에게 미리 받은 약 133억 달러를 돌려줄 예정이라고 밝혔다. 미국 정부가 중국계 기업의 해외 법인까지 첨단 AI 칩 이용을 제한한 데 따른 것으로 전해졌다.",
-   "published": "2026-12-16T14:50+09:00",
+   "title": "앤트로픽, 엔비디아 칩 사려 170억 달러 조달 협의",
+   "summary": "블룸버그와 로이터가 소식통을 인용해 보도했다. 아폴로·블랙스톤·골드만삭스가 자금 마련에 참여하는 것으로 전해졌다. 초기 단계여서 규모와 조건은 바뀔 수 있으며, 앤트로픽은 언급하지 않았다.",
+   "published": "2026-12-17T02:46+09:00",
    "sources": [
     {
-     "name": "GuruFocus",
-     "url": "https://www.gurufocus.com/news/9258453/oracle-orcl-refunds-133b-in-prepayments-amid-china-ai-chip-curbs"
+     "name": "Business Standard(블룸버그)",
+     "url": "https://www.business-standard.com/amp/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html"
     },
     {
-     "name": "CXO Voice",
-     "url": "https://cxovoice.com/us-ai-chip-export-controls-oracle-to-refund-13-3bn-to-customers/"
+     "name": "Investing.com(로이터)",
+     "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
     }
    ]
   },
   {
    "section": "해외",
-   "title": "뉴욕타임스, 구글과 AI 콘텐츠 이용 계약",
-   "summary": "구글이 AI 서비스에서 뉴욕타임스 기사를 요약하거나 일부 인용할 수 있게 하는 다년 계약이다. 금액은 공개되지 않았다. 기사를 AI 학습에도 쓸 수 있는지는 매체마다 설명이 엇갈린다.",
-   "published": "2026-12-15T22:56+09:00",
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
-    },
-    {
-     "name": "Engadget",
-     "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/"
-    }
-   ]
-  },
-  {
-   "section": "해외",
-   "title": "구글, 부분 수정이 되는 음악 생성 모델 ‘리리아 4’ 공개",
-   "summary": "소리를 만들기 전에 곡의 구간별 설계도부터 짠다. 그래서 한 구간이나 악기 하나만 바꿔도 나머지는 그대로 유지된다. 곡 길이는 45초에서 5분까지다.",
-   "published": "2026-12-16T07:24+09:00",
+   "title": "구글, 보안 전문 AI ‘제미나이 타이타늄’ 공개",
+   "summary": "소프트웨어 취약점을 찾고 고치는 모델로, 심사를 통과한 일부 협력 기관에만 제공한다. 구글은 자체 공개한 시험 결과에서 경쟁 모델보다 높은 점수를 냈다고 밝혔다. 들으면서 동시에 말하는 음성 모델 ‘제미나이 라이브 듀플렉스 1’도 함께 내놨다.",
+   "published": "2026-12-17T07:29+09:00",
    "sources": [
     {
      "name": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
-    },
-    {
-     "name": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+     "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
     }
    ]
   },
   {
    "section": "해외",
-   "title": "앤트로픽 “AI, 생산성은 높였지만 고용·임금 영향은 아직”",
-   "summary": "자사 경제 지표 보고서에서 AI 활용도가 높은 미국 산업의 시간당 생산성이 2022년 말 이후 20% 넘게 올랐다고 밝혔다. 그 밖의 산업은 3%였다. 미국 4년제 대학의 컴퓨팅 전공 등록은 2024년 이후 20% 가까이 줄었다.",
-   "published": "2026-12-15",
-   "date_note": "12월 15일(현지)",
+   "title": "마이크론, 애플에 85억 달러 규모 미국산 메모리 공급",
+   "summary": "마이크론이 애플과 공급 계약을 맺었다고 밝혔다. 이 소식과 미국의 대중국 반도체 수출 확대 기대가 겹치며 16일(현지) 반도체주가 크게 올랐다. 마이크론은 7.9%, 필라델피아 반도체지수는 6% 상승했다.",
+   "published": "2026-12-17T06:43+09:00",
    "sources": [
     {
-     "name": "Anthropic",
-     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+     "name": "서울경제(영문)",
+     "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "AI 코딩 기업 코그니션, 보안업체 젤릭 인수",
+   "summary": "AI 개발 도구 ‘데빈’을 만드는 코그니션이 보안업체 젤릭을 사들였다. 앱의 취약점을 스스로 찾는 보안 에이전트 ‘V12’도 인수 대상에 들어 있다. 금액은 공개하지 않았고, 두 달이 안 돼 이뤄진 두 번째 보안 기업 인수다.",
+   "published": "2026-12-17T03:00+09:00",
+   "sources": [
+    {
+     "name": "Yahoo Finance(테크크런치)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cognition-acquires-zellic-second-cyber-180000859.html"
     }
    ]
   }
