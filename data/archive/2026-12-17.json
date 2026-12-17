@@ -1,0 +1,122 @@
+{
+ "window_start": "2026-12-16T09:00+09:00",
+ "window_end": "2026-12-17T09:00+09:00",
+ "stories": [
+  {
+   "section": "국내",
+   "title": "카카오, 기업용 AI 상담·결제 연결 플랫폼 출시",
+   "summary": "기업이 카카오톡 채널과 쇼핑몰을 한 번 연결해 두면 카카오의 AI 에이전트를 이어서 쓸 수 있는 ‘카나나 비즈니스 커넥트’다. 첫 에이전트는 고객 문의에 답하는 ‘카나나 상담매니저’이며, 20여 개 브랜드 채널이 연동을 준비하고 있다. 결제는 이용자가 주문 내용과 금액을 직접 확인해야 진행된다.",
+   "published": "2026-12-16T13:59+09:00",
+   "sources": [
+    {
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261216000708"
+    },
+    {
+     "name": "서울경제",
+     "url": "https://www.sedaily.com/article/20127524"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "교육부, 대학 AI 기초교육 지원 40곳으로 확대",
+   "summary": "내년에 20개 대학을 새로 뽑아 지원 대상을 두 배로 늘린다. 총예산은 132억 1,000만 원이고, 대학마다 한 해 약 3억 원씩 2년간 받는다. 인문·예체능 등 비공학 계열 학생이 자기 전공에 AI를 활용하도록 돕는 데 무게를 둔다.",
+   "published": "2026-12-17T07:00+09:00",
+   "sources": [
+    {
+     "name": "뉴스후플러스",
+     "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77279"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "삼정KPMG, 정보보호 공시 돕는 AI 플랫폼 내년 1월 출시",
+   "summary": "AI가 항목 분류를 추천하고 공시 양식을 자동으로 만들어 주는 서비스다. 내년부터 정보보호 공시 의무가 유가증권·코스닥 상장사 전체로 넓어지는 데 맞춰 개발했다. 공시하지 않으면 과태료를 물 수 있다.",
+   "published": "2026-12-17T08:41+09:00",
+   "sources": [
+    {
+     "name": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026121708413937720"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "미국 4개 주, 오픈AI·앤트로픽·구글 등 AI 기업 9곳에 소송",
+   "summary": "로드아일랜드·뉴멕시코·켄터키·뉴햄프셔주 법무장관이 최첨단 AI 개발은 ‘극도로 위험한 활동’이라고 주장하며 소송을 냈다. 독립 감시인이 안전하다고 판단할 때까지 고위험 신규 모델의 학습과 출시를 막아 달라는 요구다. 메타, 스페이스X와 딥시크 등 중국 기업도 피고에 포함됐다.",
+   "published": "2026-12-17T06:31+09:00",
+   "sources": [
+    {
+     "name": "NBC Montana",
+     "url": "https://nbcmontana.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "미 하원 민주당, ‘AI 권리장전’ 10개 원칙 공개",
+   "summary": "최첨단 AI 모델은 출시 전에 의무 심사를 받고, AI 에이전트는 사람이 아님을 밝혀야 한다는 내용이다. 공공 안전에 피해를 주면 개발사가 책임지게 하자는 원칙도 담았다. 특정 법안을 지지한 것은 아니며, 법안이 통과돼도 대통령이 거부권을 쓸 수 있다.",
+   "published": "2026-12-17T08:13+09:00",
+   "sources": [
+    {
+     "name": "이데일리",
+     "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01797446645679504"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "앤트로픽, 엔비디아 칩 사려 170억 달러 조달 협의",
+   "summary": "블룸버그와 로이터가 소식통을 인용해 보도했다. 아폴로·블랙스톤·골드만삭스가 자금 마련에 참여하는 것으로 전해졌다. 초기 단계여서 규모와 조건은 바뀔 수 있으며, 앤트로픽은 언급하지 않았다.",
+   "published": "2026-12-17T02:46+09:00",
+   "sources": [
+    {
+     "name": "Business Standard(블룸버그)",
+     "url": "https://www.business-standard.com/amp/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html"
+    },
+    {
+     "name": "Investing.com(로이터)",
+     "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "구글, 보안 전문 AI ‘제미나이 타이타늄’ 공개",
+   "summary": "소프트웨어 취약점을 찾고 고치는 모델로, 심사를 통과한 일부 협력 기관에만 제공한다. 구글은 자체 공개한 시험 결과에서 경쟁 모델보다 높은 점수를 냈다고 밝혔다. 들으면서 동시에 말하는 음성 모델 ‘제미나이 라이브 듀플렉스 1’도 함께 내놨다.",
+   "published": "2026-12-17T07:29+09:00",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "마이크론, 애플에 85억 달러 규모 미국산 메모리 공급",
+   "summary": "마이크론이 애플과 공급 계약을 맺었다고 밝혔다. 이 소식과 미국의 대중국 반도체 수출 확대 기대가 겹치며 16일(현지) 반도체주가 크게 올랐다. 마이크론은 7.9%, 필라델피아 반도체지수는 6% 상승했다.",
+   "published": "2026-12-17T06:43+09:00",
+   "sources": [
+    {
+     "name": "서울경제(영문)",
+     "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "AI 코딩 기업 코그니션, 보안업체 젤릭 인수",
+   "summary": "AI 개발 도구 ‘데빈’을 만드는 코그니션이 보안업체 젤릭을 사들였다. 앱의 취약점을 스스로 찾는 보안 에이전트 ‘V12’도 인수 대상에 들어 있다. 금액은 공개하지 않았고, 두 달이 안 돼 이뤄진 두 번째 보안 기업 인수다.",
+   "published": "2026-12-17T03:00+09:00",
+   "sources": [
+    {
+     "name": "Yahoo Finance(테크크런치)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cognition-acquires-zellic-second-cyber-180000859.html"
+    }
+   ]
+  }
+ ]
+}

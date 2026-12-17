@@ -1,0 +1,163 @@
+{
+ "window_start": "2026-12-15T17:55+09:00",
+ "window_end": "2026-12-16T17:55+09:00",
+ "stories": [
+  {
+   "section": "국내",
+   "title": "네이버, 개인형 AI 에이전트 ‘버드’ 출시",
+   "summary": "쇼핑·예약·지도·캘린더·메일을 한 대화창에서 처리하는 앱이다. 만 19세 이상 회원이 본인 인증을 거쳐 쓸 수 있고, 친구 초대 방식으로 이용자를 차례로 늘린다. 결제와 예약 확정은 이용자가 마지막에 승인해야 한다.",
+   "published": "2026-12-16T09:13+09:00",
+   "sources": [
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/it-science/internet-platform/6388261"
+    },
+    {
+     "name": "인공지능신문",
+     "url": "https://www.aitimes.kr/news/articleView.html?idxno=43247"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "정부, 내년 국산 AI 반도체에 4,256억 원 투자",
+   "summary": "데이터센터와 피지컬 AI용 칩을 두 축으로 연구개발과 실증 사업을 추진한다. 국산 칩의 성능을 같은 조건에서 시험하는 공인 인증 ‘K-Perf TTA Verified’도 시작했다. 측정에 쓰는 AI 모델은 4종에서 12종으로 늘었다.",
+   "published": "2026-12-16T10:00+09:00",
+   "sources": [
+    {
+     "name": "SBS",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895304"
+    },
+    {
+     "name": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026121608233111165"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "교육부 “AI 판별 결과만으로 부정행위 단정 못 한다”",
+   "summary": "교육 분야 AI 윤리원칙을 4년 만에 고친 시안을 공개했다. 과제나 연구에 AI를 썼다면 사용 사실과 범위를 밝히고, 부정행위 여부는 당사자 설명과 다른 증거까지 살펴 판단하도록 했다. 법적 구속력은 없으며 내년 새 학기 전에 확정할 예정이다.",
+   "published": "2026-12-16T12:00+09:00",
+   "sources": [
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/society/education/6388436"
+    },
+    {
+     "name": "경향신문",
+     "url": "https://www.khan.co.kr/article/202612161455001/"
+    },
+    {
+     "name": "서울신문",
+     "url": "https://seoul.co.kr/news/society/2026/12/16/20261216500156"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "삼성전자 “2030년 AI용 메모리 수요, 세계 생산량 넘을 수도”",
+   "summary": "AI가 대화 맥락을 기억해 두는 데 쓰는 ‘KV캐시’ 용량 수요가 해마다 2.5배씩 늘 것으로 내다봤다. 2030년에는 이 수요가 전 세계 D램과 낸드플래시 생산량을 웃돌 수 있다는 전망이다. 서울에서 열린 AI 반도체 콘퍼런스에서 나온 회사 측 추정이다.",
+   "published": "2026-12-16T15:23+09:00",
+   "sources": [
+    {
+     "name": "아이뉴스24",
+     "url": "https://m.inews24.com/v/2038093"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "엔비디아, 중국행 AI 칩 4종 출하 중단",
+   "summary": "로이터와 사우스차이나모닝포스트가 소식통을 인용해 보도했다. 미국 수출 규정상 판매할 수 있는 L20, RTX Pro 5000, RTX Pro 6000D 등이 대상이다. 중단 이유와 기간은 알려지지 않았고, 엔비디아는 바로 답하지 않았다.",
+   "published": "2026-12-15T19:00+09:00",
+   "sources": [
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-china-shipments-185149730.html"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "트럼프, 국제 AI 규제 거부… 중국과 안전장치 논의는 열어둬",
+   "summary": "미국 도럴에서 열린 G20 정상회의에서 국제기구 차원의 AI 규제를 거부한다고 밝혔다. 다만 시진핑 중국 국가주석과 안전장치를 논의하겠다고 했다. 시 주석은 공동 연구센터를 제안했고, 이탈리아·핀란드 정상은 국제 협력이 필요하다고 했다.",
+   "published": "2026-12-16T08:20+09:00",
+   "sources": [
+    {
+     "name": "Korea Times(로이터)",
+     "url": "https://www.koreatimes.co.kr/world/20261216/trump-xi-and-europeans-differ-over-global-ai-rules"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/world/trump-says-hes-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/13025546"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "오라클, 미국 칩 규제 강화로 고객 선급금 133억 달러 환불",
+   "summary": "공시에서 고객에게 미리 받은 약 133억 달러를 돌려줄 예정이라고 밝혔다. 미국 정부가 중국계 기업의 해외 법인까지 첨단 AI 칩 이용을 제한한 데 따른 것으로 전해졌다.",
+   "published": "2026-12-16T14:50+09:00",
+   "sources": [
+    {
+     "name": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9258453/oracle-orcl-refunds-133b-in-prepayments-amid-china-ai-chip-curbs"
+    },
+    {
+     "name": "CXO Voice",
+     "url": "https://cxovoice.com/us-ai-chip-export-controls-oracle-to-refund-13-3bn-to-customers/"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "뉴욕타임스, 구글과 AI 콘텐츠 이용 계약",
+   "summary": "구글이 AI 서비스에서 뉴욕타임스 기사를 요약하거나 일부 인용할 수 있게 하는 다년 계약이다. 금액은 공개되지 않았다. 기사를 AI 학습에도 쓸 수 있는지는 매체마다 설명이 엇갈린다.",
+   "published": "2026-12-15T22:56+09:00",
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "구글, 부분 수정이 되는 음악 생성 모델 ‘리리아 4’ 공개",
+   "summary": "소리를 만들기 전에 곡의 구간별 설계도부터 짠다. 그래서 한 구간이나 악기 하나만 바꿔도 나머지는 그대로 유지된다. 곡 길이는 45초에서 5분까지다.",
+   "published": "2026-12-16T07:24+09:00",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
+    },
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "앤트로픽 “AI, 생산성은 높였지만 고용·임금 영향은 아직”",
+   "summary": "자사 경제 지표 보고서에서 AI 활용도가 높은 미국 산업의 시간당 생산성이 2022년 말 이후 20% 넘게 올랐다고 밝혔다. 그 밖의 산업은 3%였다. 미국 4년제 대학의 컴퓨팅 전공 등록은 2024년 이후 20% 가까이 줄었다.",
+   "published": "2026-12-15",
+   "date_note": "12월 15일(현지)",
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    }
+   ]
+  }
+ ]
+}
