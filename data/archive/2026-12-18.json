@@ -1,0 +1,139 @@
+{
+ "window_start": "2026-12-17T09:00+09:00",
+ "window_end": "2026-12-18T09:00+09:00",
+ "stories": [
+  {
+   "section": "국내",
+   "title": "AI 기본법 개선안 공개…개발사·서비스 기업·운용자 책임 나눈다",
+   "summary": "과학기술정보통신부가 전문가 49명이 참여한 연구반의 개선안을 내놨다. 고영향 AI 서비스 제공사의 의무를 6개에서 1개로 줄이고, 병원·은행·채용 기업처럼 AI를 쓰는 곳은 ‘AI 운용자’로 따로 정해 사용 사실 공개와 사람의 감독을 맡기는 내용이다. 확정된 정부안은 아니며, 내년 초 입법 논의가 시작될 전망이다.",
+   "published": "2026-12-17T14:00+09:00",
+   "sources": [
+    {
+     "name": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026121618423120220"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "이 대통령 ‘모두의 AI’ 지지 당부…야당은 편향 문제 제기",
+   "summary": "이재명 대통령이 17일 X에 글을 올려 우리 AI를 함께 키워야 한다고 밝혔다. 한편 한 언론사와 여론조사 업체의 분석에서는 ‘모두의 AI’ 서비스 3종이 정치 질문에 대체로 중립을 지켰지만, 한쪽을 택한 답은 진보 성향이 많았다는 결과가 나왔다. 국민의힘은 편향을 바로잡고 답변 기준과 알고리즘을 공개하라고 요구했다.",
+   "published": "2026-12-17T17:53+09:00",
+   "sources": [
+    {
+     "name": "세계일보",
+     "url": "https://www.segye.com/newsView/20261217517808"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "SK하이닉스, AI 서비스별로 HBM 맞춤 설계하는 플랫폼 공개",
+   "summary": "어떤 메모리가 어떤 AI 서비스에 맞는지 시뮬레이션으로 미리 따져 보는 기술로, 미국에서 열린 반도체 학회 IEDM에서 발표했다. 회사는 같은 전력으로 처리하는 AI 작업량이 기존보다 최대 22% 늘었다고 설명했다. 칩을 직접 만들면 몇 달 걸리던 검증도 며칠로 줄어든다고 한다.",
+   "published": "2026-12-17T14:47+09:00",
+   "sources": [
+    {
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261217000992"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "래블업, 기업이 AI 토큰을 직접 만들고 공급하는 소프트웨어 출시",
+   "summary": "기업이 자체 장비로 AI 토큰(AI가 글을 처리하는 단위)을 생산하고 나눠 쓰도록 돕는 ‘토큰 팩토리 스위트’다. 엔비디아와 AMD, 리벨리온, 퓨리오사AI 등 14종의 AI 가속기를 지원한다. AI 에이전트 확산으로 토큰 사용이 늘어나는 흐름을 겨냥했다.",
+   "published": "2026-12-17T10:42+09:00",
+   "sources": [
+    {
+     "name": "지디넷코리아",
+     "url": "https://zdnet.co.kr/view/?no=20261217104005"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "마이크론 분기 매출 636억 달러…1년 새 4배 넘게 늘어",
+   "summary": "메모리 기업 마이크론이 12월 3일 끝난 분기에 매출 636억 1,000만 달러, 순이익 472억 1,000만 달러를 올렸다고 발표했다. 지난해 같은 분기 매출은 136억 4,000만 달러였다. 다음 분기 매출은 680억 달러 안팎으로 내다봤다.",
+   "published": "2026-12-18T06:01+09:00",
+   "sources": [
+    {
+     "name": "Yahoo Finance(마이크론 발표)",
+     "url": "https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "MS·아마존, 백악관 자율 AI 안전 협약에 합류",
+   "summary": "트럼프 대통령이 두 회사의 참여를 발표했다. 9월에 오픈AI·앤트로픽·구글·메타·엔비디아 등이 서명한 협약으로, 독립 감사인과 함께 AI가 설계대로 작동하는지 점검하는 내용을 담고 있다. 법적 구속력은 없다.",
+   "published": "2026-12-17T11:22+09:00",
+   "sources": [
+    {
+     "name": "Yahoo(BBC)",
+     "url": "https://www.yahoo.com/news/politics/articles/microsoft-amazon-join-trumps-ai-025813202.html"
+    },
+    {
+     "name": "Yahoo Finance(스톡트윗츠)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-join-google-meta-022203300.html"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "미 상원, 엔비디아 이사회에 중국 칩 밀수 공개 증언 요구",
+   "summary": "상원 은행위원회의 팀 스콧 위원장(공화)과 엘리자베스 워런 간사(민주)가 엔비디아 이사회 의장 등 이사 4명에게 내년 1월 청문회 출석을 요청했다. 나머지 이사 6명에게는 기록을 남기는 면담을 요구했다. 응하지 않으면 소환장을 보내겠다고 밝혔다.",
+   "published": "2026-12-18T02:42+09:00",
+   "sources": [
+    {
+     "name": "테크크런치",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "미스트랄, 공개형 AI 모델 ‘미스트랄 5’ 2종 출시",
+   "summary": "프랑스 AI 기업 미스트랄이 엔비디아와 함께 개발한 ‘나노’와 ‘플래시’를 공개했다. 누구나 내려받아 쓸 수 있는 모델이며, 큰 매출을 내는 기업에는 사용 조건이 붙는다. 회사는 플래시가 중국 딥시크의 최신 모델과 비슷한 성능이라고 주장했다.",
+   "published": "2026-12-18T03:29+09:00",
+   "sources": [
+    {
+     "name": "테크크런치",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+     "name": "미스트랄",
+     "url": "https://mistral.ai/news/mistral-5/"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "앤트로픽, AI가 찾은 생물학 가설 공개…검증에 최대 1억 달러 지원",
+   "summary": "클로드 AI가 찾아낸 생물학 연구 가설 수백 건을 모은 ‘클로드 컨젝처스’를 누구나 볼 수 있게 열었다. 실험으로 확인하려는 대학·비영리 연구자에게 과제당 현금 12만 달러와 AI 이용권 10만 달러어치를 준다. 아직 검증된 발견이 아니며, 회사도 일부는 틀릴 수 있다고 본다.",
+   "published": "2026-12-18T02:38+09:00",
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/anthropic-claude-conjectures-biology-grants/"
+    },
+    {
+     "name": "The Neuron",
+     "url": "https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "로이터 “중국 기업들, 미국 데이터센터 임차로 AI 칩 확보 모색”",
+   "summary": "로이터는 소식통 2명을 인용해 텐센트와 알리바바가 미국 안의 데이터센터를 쓰는 방안을 알아봤다고 보도했다. 현행 미국 규정으로는 중국 기업이 첨단 칩의 연산 능력을 원격으로 빌려 쓸 수 있다. 한 연구기관은 올해 말 중국 AI 연산 능력의 38%가 밀수 칩에서 나올 것으로 추정했다.",
+   "published": "2026-12-17",
+   "date_note": "12월 17일",
+   "sources": [
+    {
+     "name": "카트만두포스트(로이터)",
+     "url": "https://kathmandupost.com/world/2026/12/17/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us"
+    }
+   ]
+  }
+ ]
+}
