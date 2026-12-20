@@ -1,0 +1,138 @@
+{
+ "window_start": "2026-12-19T09:00+09:00",
+ "window_end": "2026-12-20T09:00+09:00",
+ "stories": [
+  {
+   "section": "국내",
+   "title": "미국, AI 칩 수출통제 명단에 47곳 추가…한국 업체 1곳 포함",
+   "summary": "미국 상무부가 현지시간 18일 12개 나라·지역의 47곳을 수출통제 명단에 새로 올렸고, 한국 업체 ‘마인드에스제이’도 들어갔다. 첨단 컴퓨팅 제품이 중국의 AI 개발에 쓰일 우려가 있다는 이유다. 명단에 오른 곳이 통제 대상 칩을 받으려면 미국 정부의 허가가 필요하다.",
+   "published": "2026-12-19T10:50+09:00",
+   "sources": [
+    {
+     "name": "연합뉴스(한민족센터)",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1456588"
+    },
+    {
+     "name": "AI타임스",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218645"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "네이버·카카오, 해외 빅테크와 ‘AI 비서’ 경쟁 본격화",
+   "summary": "이달 들어 네이버 ‘버드’와 카카오 컨소시엄의 ‘톡톡박사’가 나오고 메타 ‘뮤즈’도 국내에 들어오면서 개인용 AI 비서 경쟁이 뜨거워졌다. 톡톡박사는 KTX 예매와 결제, 전자증명서 발급을 돕는다. 카카오는 내년 1분기에 소상공인용 AI 패키지를 시범 운영할 계획이다.",
+   "published": "2026-12-20T09:00+09:00",
+   "sources": [
+    {
+     "name": "시사저널e",
+     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425867"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "개인정보 유출 신고, 작년의 3.37배…AI 이용한 공격도 위협",
+   "summary": "개인정보보호위원회가 잠정 집계한 올해 1~11월 개인정보 유출 신고는 1,508건으로, 지난해 전체 447건의 3.37배다. 11월 한 달에만 487건이 들어왔고 민간에서는 중소기업의 신고가 가장 많았다. 뉴스1은 AI를 활용한 사이버 공격이 정교해지고 있다는 점도 함께 짚었다.",
+   "published": "2026-12-20T06:24+09:00",
+   "sources": [
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/it-science/security-hacking/6391858"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "앤트로픽, 다음 클로드부터 ‘AI 사전 학습 연구’ 차단…업계 반발",
+   "summary": "앤트로픽이 다음 오퍼스 모델부터 대형 언어 모델의 사전 학습 연구에 클로드를 쓰지 못하게 막겠다고 밝혔다. AI 발전이 통제하기 어려울 만큼 빨라지는 것을 막기 위해서라는 설명이지만, 회사 내부 연구용 모델에는 같은 제한을 두지 않는다. 일론 머스크 등은 비판에 나섰고, 안전을 내세워 경쟁을 막는 조치라는 지적도 나왔다.",
+   "published": "2026-12-20T05:05+09:00",
+   "sources": [
+    {
+     "name": "테크크런치",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+     "name": "AI타임스",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218649"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "구글 딥마인드 AI 안전 연구자 사임…“개발 속도 늦춰야”",
+   "summary": "구글 딥마인드에서 AI의 내부 작동을 해석하는 팀을 이끌던 닐 난다가 사임을 알렸다. 그는 AI 성능이 안전 연구보다 빠르게 앞서가고 있다며 개발 속도를 늦추자고 주장했다. AI의 사고 과정을 읽어 위험을 감시하는 방법도 앞으로 3~12개월 정도만 믿을 만할 것으로 내다봤다.",
+   "published": "2026-12-19T20:09+09:00",
+   "sources": [
+    {
+     "name": "더디코더",
+     "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+    },
+    {
+     "name": "돈(아나돌루통신)",
+     "url": "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "AI 영향 큰 직종에서 청년 채용 감소…한국도 비슷한 흐름",
+   "summary": "로이터가 미국·프랑스·한국 등에서 청년의 첫 사무직 일자리가 줄고 있다는 연구들을 모아 보도했다. 스탠퍼드대 연구진은 AI 영향이 큰 분야의 청년 고용이 영향이 작은 분야의 흐름을 따랐을 때보다 19% 적다고 분석했고, 한국은행은 2022년 6월부터 4년간 줄어든 청년 일자리 28만 5,000개가 대부분 AI로 대체되기 쉬운 직종이었다고 봤다. 다만 연구자들은 AI가 직접 원인이라고 입증된 것은 아니라고 했다.",
+   "published": "2026-12-20T08:12+09:00",
+   "sources": [
+    {
+     "name": "아시아투데이",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007947"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "미 항공청, 항공관제 일부를 AI에 맡기는 방안 추진",
+   "summary": "뉴욕타임스는 전·현직 당국자 등을 인용해 미 연방항공청(FAA)이 관제 업무 일부를 AI에 넘기는 방안을 추진한다고 보도했다. 아직 초기 단계로 일정은 정해지지 않았다. 내부 고발자는 이미 도입된 AI 시스템이 승객 안전을 위협할 수 있다고 의회에 알렸고, FAA는 AI가 관제사를 돕기만 할 뿐 대체하지 않는다고 밝혔다.",
+   "published": "2026-12-20T07:52+09:00",
+   "sources": [
+    {
+     "name": "AI타임스",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218650"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "아마존, 미국 원전 부지에 소형 원자로 12기 건설 지원 계획",
+   "summary": "블룸버그가 입수한 문서에 따르면 아마존은 미국 펜실베이니아주의 비스트라 원전 부지에 소형 모듈 원자로 12기를 짓는 사업에 자금을 댈 계획이다. 합친 발전 용량은 최대 960메가와트다. 같은 곳에서 가동 중인 원자로 2기의 전기를 20년간 사는 계약도 추진하고 있으며, 회사들은 언급을 거절했다.",
+   "published": "2026-12-19T12:07+09:00",
+   "sources": [
+    {
+     "name": "비즈니스스탠더드(블룸버그)",
+     "url": "https://www.business-standard.com/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "중국 왕이 외교부장 “AI 무분별한 경쟁 막을 국제 안전장치 필요”",
+   "summary": "왕이 중국 외교부장이 19일 상하이에서 열린 세계인공지능협력기구(WAICO) 총회 뒤 AI의 무분별한 개발과 경쟁을 경고했다. 기술 감시와 위험 조기 경보, 비상 대응을 강화하자고 제안했다. 이 기구는 중국 주도로 지난 7월 38개 창립 회원국과 함께 출범했으며, 중국은 AI 국제 규칙에서 발언권을 키우려 하고 있다.",
+   "published": "2026-12-19T21:02+09:00",
+   "sources": [
+    {
+     "name": "비즈니스스탠더드(블룸버그)",
+     "url": "https://www.business-standard.com/world-news/china-s-wang-yi-seeks-global-safeguards-against-unchecked-ai-development-126121900615_1.html"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "AI 코딩 도구 게시판에 가짜 해결책…따라 하면 악성코드 설치",
+   "summary": "오픈AI ‘코덱스’와 앤트로픽 ‘클로드 코드’ 등의 깃허브 오류 신고 글에 가짜 해결책을 다는 공격이 발견됐다. 안내된 명령어를 붙여 넣으면 악성코드가 실행된다. 익명을 요청한 연구자는 저장소 45곳에서 이런 댓글 50개를 찾았다고 밝혔다.",
+   "published": "2026-12-20T00:26+09:00",
+   "sources": [
+    {
+     "name": "블리핑컴퓨터",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    }
+   ]
+  }
+ ]
+}
