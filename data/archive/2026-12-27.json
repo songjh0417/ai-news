@@ -1,0 +1,94 @@
+{
+ "window_start": "2026-12-26T09:00+09:00",
+ "window_end": "2026-12-27T09:00+09:00",
+ "stories": [
+  {
+   "section": "해외",
+   "title": "트럼프 “AI 칩 수출통제 법안 서명하겠다”…중국 “단호한 대응” 경고",
+   "summary": "트럼프 미국 대통령이 첨단 AI 칩과 반도체 장비의 대중국 수출을 더 엄격히 막는 법안에 서명하겠다고 밝혔다고 로이터가 전했다. 상·하원을 만장일치로 통과한 이 법안은 밀수를 막기 위한 칩 추적 의무와 동맹국 장비 수출 규제 강화를 담고 있다. 중국 상무부는 법이 시행되면 단호한 대응 조치를 하겠다고 했고, 로이터는 중국이 희토류 수출 제한까지 검토 중이라고 보도했다.",
+   "published": "2026-12-26T11:03+09:00",
+   "sources": [
+    {
+     "name": "온마노라마(로이터)",
+     "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+    },
+    {
+     "name": "타이베이타임스(로이터)",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "이 대통령 “AI 못 쓰면 생존 어려워…국민 AI 역량은 국가 책임”",
+   "summary": "이재명 대통령이 26일 AI를 활용하지 못하면 살아남기 어려운 시대가 왔다며, 국민에게 최소한의 AI 역량을 갖추게 하는 것은 국가의 책임이라고 밝혔다. 정부는 국민 AI 역량 교육 체계와, 성과에 연동한 AI 학습비 지급 방안을 검토하고 있다. 이 대통령은 해외 민간 기업에만 의존할 수 없다며 주권 AI의 필요성도 강조했다.",
+   "published": "2026-12-26T10:41+09:00",
+   "sources": [
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/politics/president/6398972"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "WSJ “북한 해커, 챗GPT·제미나이 등 미국 AI로 4억 달러 넘게 탈취”",
+   "summary": "월스트리트저널이 북한 해킹 조직의 1년치 작업 기록을 분석한 결과, 이들이 악성코드 제작과 표적 선정 등 공격 거의 전 단계에 제미나이·챗GPT 등 미국 AI 서비스를 썼다고 보도했다. 피해자는 1400명이 넘고, 미 연방수사국(FBI)은 ‘페이스스틸러’로 불리는 이 작전으로 가상자산 4억 달러 이상이 빠져나갔다고 추정했다. 해커들은 가짜 화상회의로 피해자를 유인하고 지인의 얼굴 영상까지 도용한 것으로 전해졌다.",
+   "published": "2026-12-26T16:02+09:00",
+   "sources": [
+    {
+     "name": "전자신문",
+     "url": "https://www.etnews.com/20261226000043"
+    },
+    {
+     "name": "아시아투데이",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010392"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "일본, 내년 피지컬 AI 모델 개발에 약 7조 원 편성…전년의 2.2배",
+   "summary": "일본 정부가 2027회계연도 예산안에 로봇 등에 쓰이는 피지컬 AI 기반 모델 개발 예산 8577억 엔(약 7조 원)을 반영했다. 올해 당초 예산 3873억 엔의 2.2배이며, 전체 AI·반도체 지원 예산 1조 9815억 엔의 약 43%를 차지한다. 예산안은 25일 각의를 통과했고, 국회 승인을 거쳐 4월부터 집행된다.",
+   "published": "2026-12-26T15:55+09:00",
+   "sources": [
+    {
+     "name": "AI타임스",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218883"
+    },
+    {
+     "name": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/World/2026/12/2026122618302173239a1f309431_1"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "“내년 HBM 점유율, 삼성이 SK하이닉스 앞선다” 전망",
+   "summary": "시장조사업체 카운터포인트리서치는 내년 세계 HBM 출하량에서 삼성전자 점유율이 올해 31%에서 40%로 오르고, SK하이닉스는 46%에서 37%로 내려갈 것으로 내다봤다. 삼성전자는 올해 D램 전체 매출 점유율에서도 38%로 SK하이닉스(28%)를 다시 앞선 것으로 추정됐다. 삼성은 내년 HBM4E, 2028년 HBM5를 내놓을 계획이다.",
+   "published": "2026-12-26T10:00+09:00",
+   "sources": [
+    {
+     "name": "서울경제",
+     "url": "https://m.sedaily.com/article/20130834"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "아마존, 오픈AI·메타 AI 쇼핑 에이전트 허용 협상 보도",
+   "summary": "아마존이 그동안 막아 온 오픈AI와 메타의 AI 쇼핑 에이전트를 자사 쇼핑몰과 연결하는 방안을 두 회사와 논의하고 있다고 파이낸셜타임스가 보도했다. 보도에 따르면 아마존은 자사 데이터 가치에 맞는 수수료를 원하고 있으며, 고객 데이터와 수수료 문제가 정리되지 않아 협상은 더디게 진행되고 있다. 아마존은 이달 21일 외부 쇼핑 에이전트 ‘인스팅트’와 첫 제휴를 발표한 바 있다.",
+   "published": "2026-12-27T00:19+09:00",
+   "sources": [
+    {
+     "name": "스톡애널리시스(FT 인용)",
+     "url": "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/"
+    },
+    {
+     "name": "이컴데일리(FT 인용)",
+     "url": "https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/"
+    }
+   ]
+  }
+ ]
+}
