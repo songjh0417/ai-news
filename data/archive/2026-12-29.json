@@ -1,0 +1,111 @@
+{
+ "window_start": "2026-12-28T09:00+09:00",
+ "window_end": "2026-12-29T09:00+09:00",
+ "stories": [
+  {
+   "section": "해외",
+   "title": "트럼프, AI 칩 수출통제법 “서명은 안 하지만 시행은 막지 않겠다”",
+   "summary": "트럼프 미국 대통령이 미국 시간 27일, 의회를 만장일치로 통과한 ‘수출통제 현대화법’에 서명하지 않되 거부권도 쓰지 않아 법이 그대로 효력을 갖게 하겠다고 밝혔다. 크리스마스이브에 서명하겠다고 한 말을 며칠 만에 뒤집은 것으로, 그는 이 법이 미중 관계를 해치고 미국 농민에게 피해를 준다고 주장했다. 법은 엔비디아 블랙웰 같은 최신 칩의 중국 판매를 막는 내용을 담았고, 28일 뉴욕 증시는 소폭 내렸지만 반도체 지수는 0.84% 올랐다.",
+   "published": "2026-12-29T08:26+09:00",
+   "sources": [
+    {
+     "name": "악시오스",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+    },
+    {
+     "name": "ABC뉴스",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    },
+    {
+     "name": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612290817361787"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "개인정보위 “AI 에이전트가 사고 내도 책임은 사업자에게”",
+   "summary": "개인정보보호위원회가 28일 AI 에이전트가 스스로 일을 처리하는 서비스를 위한 ‘에이전틱 AI 개인정보 처리 안내서’를 내놨다. AI가 알아서 움직여도 개인정보 보호 책임은 서비스 사업자에게 있고, 에이전트는 일에 꼭 필요한 정보와 권한만 써야 한다는 것이 핵심이다. 이용자가 시킨 범위 안에서는 매번 동의를 받지 않아도 외부 업체에 정보를 넘길 수 있게 하는 대신, 이용자가 AI의 기억을 보고 지울 수 있도록 했다.",
+   "published": "2026-12-28T11:00+09:00",
+   "sources": [
+    {
+     "name": "지디넷코리아",
+     "url": "https://zdnet.co.kr/view/?no=20261228110003"
+    },
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/it-science/security-hacking/6400056"
+    },
+    {
+     "name": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026122809433410159"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 양산 시작…예정보다 앞당겨",
+   "summary": "SK하이닉스가 HBM4E 개발을 마치고 8단 32GB 제품의 양산에 들어갔다고 발표했다. 이전 세대인 HBM4보다 전력 효율이 20% 넘게 좋아졌고, 핀당 속도는 16Gbps를 넘는다고 회사는 밝혔다. 지난 7월에는 대량 생산 목표를 2027년으로 잡았는데 고객 수요에 맞춰 일정을 앞당긴 것이다.",
+   "published": "2026-12-28T15:59+09:00",
+   "sources": [
+    {
+     "name": "SK하이닉스 뉴스룸",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+     "name": "애널리틱스인디아매거진",
+     "url": "https://analyticsindiamag.com/ai-news/sk-hynix-begins-mass-production-of-next-generation-hbm4e-memory"
+    },
+    {
+     "name": "쿼츠",
+     "url": "https://qz.com/sk-hynix-mass-production-hbm4e-ahead-schedule-122826"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "중국 첫 ‘AI 기본법’ 초안, 입법기관 심의 시작",
+   "summary": "중국 최고 입법기관인 전국인민대표대회 상무위원회에 81개 조항으로 된 AI 법 초안이 28일 처음 제출됐다. 초안은 AI를 등급과 유형으로 나누고 이른바 ‘핵심 AI’에 별도 규칙을 두는 내용으로 알려졌지만, 전문은 아직 공개되지 않았다. 보통 세 차례 심의를 거치는 만큼 이번 주 표결은 어렵고, 2027년 말쯤 통과될 것이라는 전망이 나온다.",
+   "published": "2026-12-28T15:32+09:00",
+   "sources": [
+    {
+     "name": "라프레세",
+     "url": "https://uk.lapresse.it/world-en/2026/12/28/china-draft-law-on-artificial-intelligence-submitted-to-parliament/"
+    },
+    {
+     "name": "더넥스트웹",
+     "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "정부, 내년 GPU 6000장 빌려 연구자에게 지원…3870억 원 투입",
+   "summary": "과학기술정보통신부와 정보통신산업진흥원이 2027년 국내 기업·대학·연구소의 AI 연구를 돕기 위해 GPU 약 6000장을 빌려 나눠 주는 사업의 운영기관을 모집한다. 총사업비는 3870억 원이며 이 가운데 약 3845억 원이 GPU 공급 비용이다. 신청은 내년 1월 14일부터 25일까지 받는다.",
+   "published": "2026-12-28T09:47+09:00",
+   "sources": [
+    {
+     "name": "CWN",
+     "url": "https://www.cwn.kr/news/articleView.html?idxno=65148"
+    },
+    {
+     "name": "AI타임스",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218924"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "싱가포르, ‘엔비디아 칩 유출 의혹’ 메가스피드 첫 기소",
+   "summary": "싱가포르 당국이 엔비디아 칩 우회 수출 의혹을 받는 클라우드 업체 메가스피드를 범죄수익 관련 혐의 2건으로 법정에 세웠다. 대상은 엔비디아 칩이 든 서버 576대, 약 1억 6180만 달러어치이며, 혐의는 싱가포르 국내법에 따른 것으로 중국으로 밀반출했다는 내용은 아니다. 메가스피드는 혐의를 부인했고 다음 재판은 2월 22일이다.",
+   "published": "2026-12-28",
+   "date_note": "12월 28일(현지)",
+   "sources": [
+    {
+     "name": "더넥스트웹",
+     "url": "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia"
+    }
+   ]
+  }
+ ]
+}
