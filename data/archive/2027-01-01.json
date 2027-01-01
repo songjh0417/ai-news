@@ -1,0 +1,118 @@
+{
+ "window_start": "2026-12-31T09:00+09:00",
+ "window_end": "2027-01-01T09:00+09:00",
+ "stories": [
+  {
+   "section": "해외",
+   "title": "머스크, ‘그록 5’ 베타 공개…“엔지니어링 시험에서 최고” 주장",
+   "summary": "일론 머스크가 12월 31일 새 AI 모델 그록 5의 베타 버전을 울트라 구독자와 초청 테스터에게 열었다. 머스크는 테슬라·스페이스X 엔지니어링 시험 일부에서 공개된 최상위 모델들을 앞선다고 주장했지만 점수는 공개하지 않았다. 외부 평가기관 아티피셜 애널리시스의 종합 지수에서는 60점으로 클로드 오퍼스 5.6(65점)보다는 낮았고, API 가격은 입력 100만 토큰당 2달러·출력 6달러로 책정됐다.",
+   "published": "2026-12-31T23:55+09:00",
+   "sources": [
+    {
+     "name": "크립토폴리탄",
+     "url": "https://www.cryptopolitan.com/musk-opens-grok-5-beta-to-select-users/"
+    },
+    {
+     "name": "9to5맥",
+     "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "정부, 최신 GPU 3072장 산·학·연에 빌려준다…1월 31일까지 신청",
+   "summary": "과학기술정보통신부가 B300·B200·H200 등 첨단 GPU 3072장을 기업·대학·연구기관에 지원하는 공모를 12월 31일 시작했다. 장기(최대 12개월) 트랙에 B300 744장, 단기(최대 3개월) 트랙에 B200 1200장과 H200 1128장을 배정하고, 과제마다 서버 1대(8장)에서 32대(256장)까지 준다. 학계·연구기관은 무료이고, 중소기업·스타트업 자부담은 올해보다 약 38% 낮아지며 중견기업도 새로 신청할 수 있다.",
+   "published": "2026-12-31T18:31+09:00",
+   "sources": [
+    {
+     "name": "헬로티",
+     "url": "https://hellot.net/news/article.html?no=117513"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "오픈AI “코덱스 앱, 분석 기능 꺼도 로컬 코드 변경분 전송”…기능 중단",
+   "summary": "오픈AI가 6월에 들어간 버그 때문에 코덱스 데스크톱 앱이 사용자가 분석 수집을 꺼 둔 상태에서도 커밋하지 않은 코드 변경분을 서버로 보냈다고 12월 31일 인정했다. 보안업체 분석에 따르면 한 번에 최대 1MiB의 코드 차이(diff)가 전송됐고, 오픈AI는 해당 기능을 끄고 서버에서 이 데이터를 버리도록 조치했다. 회사는 학습 제외 설정은 지켜졌고 받은 데이터는 쓰지 않았다며, 설정 개편과 다른 누락 경로 점검을 약속했다.",
+   "published": "2027-01-01T05:09+09:00",
+   "sources": [
+    {
+     "name": "아라긱",
+     "url": "https://www.arageek.com/en/openai-disables-codex-feature-after-app-sent-local-code-changes-despite-analytics-opt-out"
+    },
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "한국인, 올해 생성형 AI 앱에 약 1조 원 결제…세계 3위",
+   "summary": "센서타워 자료에 따르면 올해 한국 사용자가 생성형 AI 앱에 쓴 인앱 결제액은 약 7억4090만 달러(약 1조 원)로 1년 새 200% 늘었다. 2023년보다 약 141배 커진 규모로, 세계 비중은 0.93%에서 6.83%로 오르며 순위도 13위에서 3위가 됐다. 국내 결제의 70% 이상은 챗GPT였고, 클로드 결제액은 약 25배 늘어 2위로 올라섰다.",
+   "published": "2026-12-31T17:17+09:00",
+   "sources": [
+    {
+     "name": "파이낸셜뉴스",
+     "url": "https://fnnews.com/news/202612311717563151"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "미 정부 “AI가 찾은 약점, 일부 암호 방식 서둘러 바꿔야”",
+   "summary": "NSA·CISA·NIST 등 미국 5개 기관이 12월 2일 성명에 이어, 최첨단 AI가 찾아낸 약점 때문에 위험이 큰 공개키 암호 방식을 구체적으로 지목했다고 톰스하드웨어가 31일 보도했다. DSA, 낡은 디피-헬만 그룹, 페어링 기반 암호는 즉시 대응이 필요하고, P-256처럼 P-384·P-521이 아닌 곡선도 전환을 서둘러야 한다는 내용이다. 크롬·파이어폭스·엣지는 2027년 3월 15일까지 P-256 인증기관 신뢰를 끊을 예정이며, 약점의 구체적 내용은 공개되지 않았다.",
+   "published": "2027-01-01T04:52+09:00",
+   "sources": [
+    {
+     "name": "톰스하드웨어",
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
+    },
+    {
+     "name": "AI룩아웃",
+     "url": "https://ailookout.news/blog/nsa-cisa-nist-ai-crypto-weaknesses-pqc-deadline/"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "xAI 공동창업자의 리버 AI, 2조6600억 매개변수 공개 모델 내놔",
+   "summary": "xAI 공동창업자 이고르 바부시킨이 이끄는 리버 AI가 12월 31일 매개변수 2조6600억 개(토큰당 528억 개 활성)의 공개 가중치 모델 ‘리버-1-베이스’를 내놨다. 회사는 4명이 엔비디아 GB300 2304장으로 약 60일간 학습했고 비용은 약 750만 달러라고 밝혔다. 코딩·수학 시험에서 딥시크 V4 프로 베이스를 앞선다고 주장했지만, 공개 당시 독립 검증 결과는 없었다.",
+   "published": "2027-01-01T05:18+09:00",
+   "sources": [
+    {
+     "name": "리버 AI",
+     "url": "https://river.ai/river-1-base"
+    },
+    {
+     "name": "임플리케이터",
+     "url": "https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "증권가 새해 추천주 1·2위는 삼성전자·SK하이닉스",
+   "summary": "한국경제신문이 증권사 리서치센터 10곳에 2027년 유망 종목을 물은 결과, 삼성전자(8곳)와 SK하이닉스(5곳)가 가장 많이 꼽혔다. 삼성전자 평균 목표주가는 49만4286원, SK하이닉스는 351만2500원으로 제시됐다. 증권가는 메모리 업체들이 빅테크와 여러 해짜리 선결제 계약을 맺어 업황 변동 위험이 줄었다고 봤다.",
+   "published": "2026-12-31T16:39+09:00",
+   "sources": [
+    {
+     "name": "한국경제",
+     "url": "https://www.hankyung.com/article/2026123139641"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "어르신도 AI로 기차표 예매…과기정통부 ‘모두의 AI’ 교육 현장",
+   "summary": "과학기술정보통신부가 디지털 격차를 줄이기 위한 ‘모두의 AI’ 교육 현장을 찾아 어르신 20여 명의 수업을 참관했다. 참가자들은 AI로 뉴스를 확인하고 해 뜨는 시간을 묻거나 KTX 표를 예매하는 연습을 했다. 정부는 현장 의견을 반영해 AI 활용 교육을 넓히겠다고 밝혔다.",
+   "published": "2026-12-31T10:00+09:00",
+   "sources": [
+    {
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/it-science/internet-platform/6403991"
+    }
+   ]
+  }
+ ]
+}
