@@ -1,0 +1,71 @@
+{
+ "window_start": "2027-01-01T09:00+09:00",
+ "window_end": "2027-01-02T09:00+09:00",
+ "stories": [
+  {
+   "section": "국내",
+   "title": "반도체 수출 3배로…지난해 수출 1조1931억 달러로 사상 최대",
+   "summary": "산업통상부 집계에 따르면 2026년 수출은 1조1931억 달러로 1년 전보다 68.2% 늘며 처음 1조 달러를 넘었고, 무역흑자도 4048억 달러에 이르렀다. 반도체 수출이 5342억 달러로 208% 늘어 전체의 44.8%를 차지했고, AI 서버용 저장장치 수요 덕에 컴퓨터 수출도 629억 달러로 358% 증가했다. 정부는 한국의 세계 수출 순위가 4위로 오를 것으로 보지만, 업계 일각에서는 AI 투자가 정점을 지날 수 있다는 우려와 미국 관세 조사를 새해 위험 요인으로 꼽았다.",
+   "published": "2027-01-01T09:15+09:00",
+   "sources": [
+    {
+     "name": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202701010908465827"
+    },
+    {
+     "name": "아이뉴스24",
+     "url": "https://m.inews24.com/view/9994339"
+    },
+    {
+     "name": "파이낸셜뉴스(연합)",
+     "url": "https://www.fnnews.com/news/202701011115210134"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "美 차기 하원의장 제프리스 “첨단 AI 개발 잠시 멈춰야”",
+   "summary": "1월 3일 미국 하원 다수당이 되는 민주당의 하킴 제프리스 대표가 파이낸셜타임스(FT) 인터뷰에서 안전이 확인될 때까지 첨단 AI 모델 개발을 늦추고 멈춰야 한다고 말했다고 로이터가 1월 1일 전했다. 그는 AI 시장 거품 우려도 지켜보고 있다고 밝혔다. 다만 의회가 개발 중단을 직접 강제할 수단은 분명하지 않으며, 다음 달에는 주요 AI 기업 최고경영자들이 하원 에너지·상무위원회에 출석할 예정이다.",
+   "published": "2027-01-02T07:02+09:00",
+   "sources": [
+    {
+     "name": "로이터(WHTC 전재)",
+     "url": "https://whtc.com/2027/01/01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+    },
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/incoming-house-speaker-hakeem-jeffries-calls-for-pause-on-advanced-ai-model-development/"
+    }
+   ]
+  },
+  {
+   "section": "국내",
+   "title": "SKT 정재헌 대표 신년사 “올해는 AI 사업 성과 내는 해”",
+   "summary": "SK텔레콤 정재헌 대표가 신년사에서 지난해가 고객 신뢰를 회복하고 AI 사업 방향을 잡은 해였다면 2027년은 성과를 내는 해라고 말했다. 통신 상품·마케팅·네트워크 운영 전반의 AI 전환, 기업용 AI 시장 선점과 AI 데이터센터 사업 확대를 핵심 방향으로 제시했다. 구체적인 투자 규모나 목표 수치는 밝히지 않았다.",
+   "published": "2027-01-01T09:34+09:00",
+   "sources": [
+    {
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20270101000077"
+    }
+   ]
+  },
+  {
+   "section": "해외",
+   "title": "美 버지니아, 다섯 번째로 사이버 비상사태…“AI가 공격 속도 높여”",
+   "summary": "미국 버지니아주가 12월 31일 사회복지부 등 주 기관 시스템이 공격받은 뒤 45일간의 비상사태를 선포해, 12월 한 달 동안 메릴랜드·미주리·캔자스·와이오밍에 이어 다섯 번째 주가 됐다. 주지사 행정명령은 AI가 공격의 속도와 규모를 키웠다고 적었지만, 이번 공격들에 AI가 쓰였는지는 수사 결과로 확인되지 않았다. 버지니아는 비상 대응에 최대 1200만 달러를 쓰고 주방위군을 동원할 수 있게 했다.",
+   "published": "2027-01-01",
+   "date_note": "1월 1일(현지)",
+   "sources": [
+    {
+     "name": "핫하드웨어",
+     "url": "https://hothardware.com/news/five-us-states-declare-state-of-emergency-over-escalating-ai-cyberattacks"
+    },
+    {
+     "name": "CBS 뉴스",
+     "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+    }
+   ]
+  }
+ ]
+}
